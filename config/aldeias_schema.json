@@ -1,0 +1,20 @@
+[
+    {"name": "X", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Y", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "OBJECTID", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Denominacao", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "EntidadeGestora", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "E_mail", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Link", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Endereco_ent_gest", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Codigo_postal", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Localidade_CP", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "FiabilidadeGeo", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Freguesia", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Concelho", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "RedeAldeias", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "Distrito", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "NUTSIII", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "NUTSII", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "ERT", "type": "STRING", "mode": "NULLABLE"}
+]
